@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="erp-bg">
+    <div class="feedback-container shadow p-4 bg-white rounded">
+        <h3 class="text-center text-primary mb-4">Student Feedback Form</h3>
+        <form method="POST">
+            <input type="text" name="name" class="form-control mb-3" placeholder="Your Name" required>
+            <input type="text" name="course" class="form-control mb-3" placeholder="Course Name" required>
+            <input type="text" name="instructor" class="form-control mb-3" placeholder="Instructor Name" required>
+            <input type="number" name="rating" class="form-control mb-3" placeholder="Rating (1–5)" min="1" max="5" required>
+            <textarea name="comments" class="form-control mb-3" placeholder="Your Comments" required></textarea>
+            <button class="btn btn-primary w-100">Submit Feedback</button>
+        </form>
+    </div>
+</body>
+</html>

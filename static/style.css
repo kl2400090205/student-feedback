@@ -1,0 +1,51 @@
+/* Basic reset */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, "Poppins", sans-serif;color:#fff}
+
+/* Top background and main layout */
+.main-container{
+  min-height:100vh;
+  background: linear-gradient(120deg, rgba(3,37,65,0.6), rgba(10,60,95,0.6)),
+              url('/static/bg.jpg') no-repeat center center/cover;
+  padding-bottom:60px;
+}
+
+/* topbar */
+.topbar{
+  background: rgba(0,45,85,0.72) !important;
+  padding: 12px 0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* glass card style used throughout */
+.glass{
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border-radius:12px;
+  padding:16px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.45);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* center content on index */
+.content{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height: calc(100vh - 90px);
+}
+
+/* card sizes */
+.card.w-75{max-width:980px}
+.login-card{max-width:420px;margin:40px auto}
+.form-card{max-width:760px;margin:30px auto}
+
+/* tables and lists */
+.table { background: rgba(255,255,255,0.02); color: #fff; }
+.table th, .table td { vertical-align: middle; }
+
+/* small responsive tweaks */
+@media (max-width:768px){
+  .content{height:auto;padding:40px 10px}
+  .card.w-75{width:94%}
+  .login-card{margin:20px}
+}
